@@ -1,4 +1,4 @@
-FROM ghcr.io/euronetzrt/django:3.22.0
+FROM ghcr.io/euronetzrt/django:3.24.4
 
 LABEL org.opencontainers.image.authors "Richard Kojedzinszky <richard@kojedz.in>"
 LABEL org.opencontainers.image.source https://github.com/rkojedzinszky/docker-registry-auth
